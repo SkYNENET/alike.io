@@ -1,0 +1,116 @@
+ :root {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #333333;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #cdcdcd;
+}
+
+#game {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.menu-screen {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(#c0c0c0 1px, transparent 1px),
+    linear-gradient(90deg, #c0c0c0 1px, transparent 1px),
+    #cdcdcd;
+  background-size: 40px 40px;
+  z-index: 8;
+}
+
+.menu-screen.hidden {
+  display: none;
+}
+
+.panel {
+  background: #ececec;
+  border: 2px solid #a9a9a9;
+  padding: 20px;
+  min-width: 320px;
+}
+
+.choice-overlay {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: min(760px, calc(100vw - 40px));
+  background: #ececec;
+  border: 2px solid #a9a9a9;
+  padding: 16px;
+  z-index: 10;
+}
+
+.choice-overlay.hidden {
+  display: none;
+}
+
+.choice-overlay h3 {
+  margin: 0 0 8px;
+}
+
+.choice-overlay p {
+  margin: 0 0 12px;
+  color: #444;
+}
+
+.choice-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.choice-item {
+  text-align: left;
+  border: 2px solid #9f9f9f;
+  background: #f6f6f6;
+  color: #333;
+  padding: 10px;
+  min-height: 96px;
+}
+
+.choice-item span {
+  display: block;
+  font-size: 13px;
+  margin-top: 8px;
+  color: #555;
+}
+
+h1,
+h2 {
+  margin: 0 0 16px;
+}
+
+input,
+button {
+  width: 100%;
+  border: 2px solid #9f9f9f;
+  background: #f8f8f8;
+  color: #333333;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+button {
+  cursor: pointer;
+}
